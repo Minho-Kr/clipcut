@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 authors = ["Minho"]
 description = "Friendly video cutting CLI on top of ffmpeg: trim, concat, GIF, fit-to-size, silence removal and EDL cuts"
-license = "LicenseRef-Proprietary"
+license = "MIT OR Apache-2.0"
 repository = "https://github.com/Minho-Kr/clipcut"
 publish = false
 
